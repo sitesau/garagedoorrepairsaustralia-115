@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1168,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-115",
+  "project": "garage-door-repair-services-myths-26eea9d17dc38f59912c273bf2369",
+  "parent_t1_ref": "garagedoorrepairsaustralia-157",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repair services myths",
+  "intended_url": "https://sitesau.github.io/garagedoorrepairsaustralia-115/",
+  "tier": "T2",
+  "writeback_nonce": "f8e73f0112472ab5",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/garage-door-repair-services-glossary-609521c74167894fe223ca53aa/",
+      "anchor": "the main guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
